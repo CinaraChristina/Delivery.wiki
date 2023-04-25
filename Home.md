@@ -2,7 +2,7 @@
 
 O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
 
-# Euquipe
+# Equipe
 
 | Nome  |       Responsabilidade    |                  Email                |    Github    |
 | ----- | ------------------------- | ------------------------------------- | ------------ |
