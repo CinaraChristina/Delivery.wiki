@@ -6,5 +6,5 @@ O Projeto é running example da disciplina de Análise e Projeto de Sistemas.
 
 | Nome  |       Responsabilidade    |                  Email                |    Github    |
 | ----- | ------------------------- | ------------------------------------- | ------------ |
-| Caio  | Documento de visã(escopo) | caang.2022119minf06@aluno.ifpi.edu.br | ca1ogabriel  |
+| Cinara  | Documento de visã(escopo) | caang.2022119minf08@aluno.ifpi.edu.br | Cinara  |
 
